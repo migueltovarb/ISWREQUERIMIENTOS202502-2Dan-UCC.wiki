@@ -1,4 +1,4 @@
-**# Sistema de Gestión de Turnos en Laboratorios**
+# **Sistema de Gestión de Turnos en Laboratorios**
 Documentación del proyecto.
 * [1. Introducción](1-Introducción)
 * [2. Descripción General](2-Descripcion-General)
