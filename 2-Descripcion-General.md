@@ -43,3 +43,14 @@ El SGTL deberá proporcionar las siguientes funciones principales:
 * **Configuración administrativa:** definir horarios permitidos, límites de uso y políticas de reserva.
 
 Estas funciones garantizan que el sistema sea útil, práctico y adaptado a las necesidades reales de los laboratorios.
+
+**2.3 Clases y Características de Usuario**
+
+El SGTL será utilizado por distintos tipos de usuarios, cada uno con permisos diferentes:
+
+| **Tipo de Usuario** | **Descripción** | **Acciones principales** |
+|----------------------|------------------|--------------------------|
+| **Estudiantes** | Usuarios que reservan equipos o zonas para prácticas o trabajos académicos. | Crear, cancelar o reprogramar reservas propias. |
+| **Profesores** | Docentes que pueden reservar laboratorios o equipos para sus clases. | Crear reservas grupales o individuales. |
+| **Personal de laboratorio** | Encargados de verificar el estado de los equipos y el cumplimiento de las normas. | Supervisar reservas y bloquear equipos si es necesario. |
+| **Administrador** | Responsable de la gestión general del sistema. | Controlar horarios, límites de uso, aforo y generar reportes. |
