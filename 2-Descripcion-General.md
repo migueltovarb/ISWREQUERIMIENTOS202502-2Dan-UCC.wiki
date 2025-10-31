@@ -54,3 +54,66 @@ El SGTL será utilizado por distintos tipos de usuarios, cada uno con permisos d
 | **Profesores** | Docentes que pueden reservar laboratorios o equipos para sus clases. | Crear reservas grupales o individuales. |
 | **Personal de laboratorio** | Encargados de verificar el estado de los equipos y el cumplimiento de las normas. | Supervisar reservas y bloquear equipos si es necesario. |
 | **Administrador** | Responsable de la gestión general del sistema. | Controlar horarios, límites de uso, aforo y generar reportes. |
+
+**2.4 Entorno Operativo**
+
+El sistema funcionará como una aplicación web alojada en los servidores de la institución.
+Se podrá acceder desde cualquier dispositivo con conexión a internet, como computadores, tablets o celulares.
+
+Entorno técnico básico:
+
+* Servidor: Linux o Windows Server.
+
+* Base de datos: MySQL o PostgreSQL.
+
+* Lenguaje backend: Node.js, Python o Java.
+
+* Frontend: HTML, CSS y JavaScript.
+
+* Navegadores compatibles: Google Chrome, Mozilla Firefox, Microsoft Edge y Safari.
+
+El sistema utilizará una conexión segura (HTTPS) para proteger los datos de los usuarios.
+
+**2.5 Restricciones de Diseño e Implementación**
+
+* Solo se podrá acceder al sistema con el carnet institucional.
+
+* El máximo de usuarios activos diarios será de 300.
+
+* Cada reserva tendrá una duración máxima de 2 horas.
+
+* Las reservas estarán disponibles solo en la jornada diurna.
+
+* El sistema debe ser accesible desde computadores y dispositivos móviles.
+
+* Los datos deberán guardarse de forma segura y confidencial.
+
+* Todas las notificaciones se enviarán usando el correo institucional.
+
+Estas restricciones garantizan que el sistema funcione correctamente dentro del entorno académico.
+
+**2.6 Documentación del Usuario**
+
+El proyecto incluirá los siguientes documentos para ayudar a los usuarios:
+
+* Manual del usuario: explica cómo ingresar, reservar y modificar turnos.
+
+* Manual del administrador: detalla las funciones de control, mantenimiento y configuración.
+
+* Guía rápida en línea: disponible dentro del sistema, con pasos básicos de uso.
+
+* Todos los documentos estarán disponibles en formato PDF y en línea.
+
+**2.7 Suposiciones y Dependencias**
+
+* Se asume que los usuarios tienen conexión estable a internet.
+
+* El sistema usará los datos de los usuarios registrados en la institución.
+
+* El servidor de la universidad estará activo y con suficiente capacidad.
+
+* El correo institucional funcionará correctamente para enviar notificaciones.
+
+* Si cambia alguna política de la institución (por ejemplo, sobre el acceso o la seguridad), se deberán hacer ajustes en el sistema.
+
+Estas suposiciones son importantes para garantizar el correcto funcionamiento del sistema.
