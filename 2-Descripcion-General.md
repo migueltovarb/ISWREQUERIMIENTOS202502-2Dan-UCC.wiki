@@ -22,24 +22,24 @@ Los principales componentes del sistema serán:
 
 En resumen, el SGTL será una herramienta digital que organiza los turnos de los laboratorios, mejora el control del uso de los recursos y ayuda a mantener un registro ordenado de todas las reservas.
 
-2.2 Funciones del Producto
+**2.2 Funciones del Producto**
 
 El SGTL deberá proporcionar las siguientes funciones principales:
 
-* Gestión de usuarios: permitir el inicio de sesión y autenticación mediante el número de carnet institucional.
+* **Gestión de usuarios:** permitir el inicio de sesión y autenticación mediante el número de carnet institucional.
 
-* Reservas: permitir crear, consultar, reprogramar o cancelar turnos de uso de equipos o zonas del laboratorio.
+* **Reservas:** permitir crear, consultar, reprogramar o cancelar turnos de uso de equipos o zonas del laboratorio.
 
-* Validación de disponibilidad: verificar en tiempo real los equipos disponibles y prevenir conflictos de horario.
+* **Validación de disponibilidad:** verificar en tiempo real los equipos disponibles y prevenir conflictos de horario.
 
-* Control de aforo: restringir el número de reservas simultáneas en función de la capacidad de cada laboratorio.
+* **Control de aforo:** restringir el número de reservas simultáneas en función de la capacidad de cada laboratorio.
 
-* Gestión de mantenimiento: permitir al administrador bloquear temporalmente equipos por reparaciones o calibración.
+* **Gestión de mantenimiento: **permitir al administrador bloquear temporalmente equipos por reparaciones o calibración.
 
-* Notificaciones automáticas: enviar correos o alertas internas antes de cada turno reservado.
+* **Notificaciones automáticas: **enviar correos o alertas internas antes de cada turno reservado.
 
-* Historial de uso: registrar cada reserva, uso y modificación para fines de auditoría o reportes.
+* **Historial de uso: **registrar cada reserva, uso y modificación para fines de auditoría o reportes.
 
-* Configuración administrativa: definir horarios permitidos, límites de uso y políticas de reserva.
+* **Configuración administrativa: **definir horarios permitidos, límites de uso y políticas de reserva.
 
 Estas funciones garantizan que el sistema sea útil, práctico y adaptado a las necesidades reales de los laboratorios.
