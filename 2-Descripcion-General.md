@@ -34,12 +34,12 @@ El SGTL deberá proporcionar las siguientes funciones principales:
 
 * **Control de aforo:** restringir el número de reservas simultáneas en función de la capacidad de cada laboratorio.
 
-* **Gestión de mantenimiento: **permitir al administrador bloquear temporalmente equipos por reparaciones o calibración.
+* **Gestión de mantenimiento:**permitir al administrador bloquear temporalmente equipos por reparaciones o calibración.
 
-* **Notificaciones automáticas: **enviar correos o alertas internas antes de cada turno reservado.
+* **Notificaciones automáticas:**enviar correos o alertas internas antes de cada turno reservado.
 
-* **Historial de uso: **registrar cada reserva, uso y modificación para fines de auditoría o reportes.
+* **Historial de uso:**registrar cada reserva, uso y modificación para fines de auditoría o reportes.
 
-* **Configuración administrativa: **definir horarios permitidos, límites de uso y políticas de reserva.
+* **Configuración administrativa:**definir horarios permitidos, límites de uso y políticas de reserva.
 
 Estas funciones garantizan que el sistema sea útil, práctico y adaptado a las necesidades reales de los laboratorios.
