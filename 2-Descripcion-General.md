@@ -130,4 +130,9 @@ El proyecto incluirá los siguientes documentos para ayudar a los usuarios:
 
 Estas suposiciones son importantes para garantizar el correcto funcionamiento del sistema.
 
-![Logo del proyecto](https://upload.wikimedia.org/wikipedia/commons/a/ab/Logo_TV_2015.png)
+## 📖 Contenido
+- [Descripción](#descripción)
+- [Instalación](#instalación)
+- [Uso](#uso)
+- [Autores](#autores)
+
