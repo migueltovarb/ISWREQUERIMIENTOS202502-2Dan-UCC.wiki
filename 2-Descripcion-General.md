@@ -130,5 +130,4 @@ El proyecto incluirá los siguientes documentos para ayudar a los usuarios:
 
 Estas suposiciones son importantes para garantizar el correcto funcionamiento del sistema.
 
-npm install
-npm start
+![Demo](https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif)
