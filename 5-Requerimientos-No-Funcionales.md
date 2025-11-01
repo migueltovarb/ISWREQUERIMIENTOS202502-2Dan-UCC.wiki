@@ -8,16 +8,6 @@ Minimo 1
 
 **5.4 Requisitos Significativos de Arquitectura**
 
-a partir de esto como se va a programar**5.1 Objetivos de Negocio**
-
-**5.2 Restricciones de Negocio**
-
-**5.3 Restricciones de Tecnología**
-
-Minimo 1
-
-**5.4 Requisitos Significativos de Arquitectura**
-
 * a partir de esto como se va a programar
 * son req q van a guiar la arquitectura del software
 * Destacar (por tener evaluación numérica )
