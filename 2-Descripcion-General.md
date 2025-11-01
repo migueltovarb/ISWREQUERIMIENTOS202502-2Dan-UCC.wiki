@@ -22,6 +22,8 @@ Los principales componentes del sistema serán:
 
 En resumen, el SGTL será una herramienta digital que organiza los turnos de los laboratorios, mejora el control del uso de los recursos y ayuda a mantener un registro ordenado de todas las reservas.
 
+---
+
 **2.2 Funciones del Producto**
 
 El SGTL deberá proporcionar las siguientes funciones principales:
@@ -44,6 +46,8 @@ El SGTL deberá proporcionar las siguientes funciones principales:
 
 Estas funciones garantizan que el sistema sea útil, práctico y adaptado a las necesidades reales de los laboratorios.
 
+---
+
 **2.3 Clases y Características de Usuario**
 
 El SGTL será utilizado por distintos tipos de usuarios, cada uno con permisos diferentes:
@@ -54,6 +58,8 @@ El SGTL será utilizado por distintos tipos de usuarios, cada uno con permisos d
 | **Profesores** | Docentes que pueden reservar laboratorios o equipos para sus clases. | Crear reservas grupales o individuales. |
 | **Personal de laboratorio** | Encargados de verificar el estado de los equipos y el cumplimiento de las normas. | Supervisar reservas y bloquear equipos si es necesario. |
 | **Administrador** | Responsable de la gestión general del sistema. | Controlar horarios, límites de uso, aforo y generar reportes. |
+
+---
 
 **2.4 Entorno Operativo**
 
@@ -74,6 +80,8 @@ Entorno técnico básico:
 
 El sistema utilizará una conexión segura (HTTPS) para proteger los datos de los usuarios.
 
+---
+
 **2.5 Restricciones de Diseño e Implementación**
 
 * Solo se podrá acceder al sistema con el carnet institucional.
@@ -92,6 +100,8 @@ El sistema utilizará una conexión segura (HTTPS) para proteger los datos de lo
 
 Estas restricciones garantizan que el sistema funcione correctamente dentro del entorno académico.
 
+---
+
 **2.6 Documentación del Usuario**
 
 El proyecto incluirá los siguientes documentos para ayudar a los usuarios:
@@ -103,6 +113,8 @@ El proyecto incluirá los siguientes documentos para ayudar a los usuarios:
 * Guía rápida en línea: disponible dentro del sistema, con pasos básicos de uso.
 
 * Todos los documentos estarán disponibles en formato PDF y en línea.
+
+---
 
 **2.7 Suposiciones y Dependencias**
 
