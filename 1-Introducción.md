@@ -1,3 +1,4 @@
+---
 **1.1 Propósito**
 
 Este documento define los requisitos funcionales y no funcionales del Sistema de Gestión de Turnos en Laboratorios, diseñado para automatizar las reservas de equipos y espacios en laboratorios de cómputo. El sistema busca optimizar el uso de los recursos, controlar el aforo y permitir una gestión eficiente por parte de los administradores.
@@ -12,6 +13,8 @@ Los requerimientos están clasificados como:
 
 * REQ-NFxx: Requerimiento no funcional.
 
+---
+
 **1.3 Audiencia objetivo**
 
 Dirigido a:
@@ -23,6 +26,8 @@ Dirigido a:
 * **Usuarios (estudiantes, profesores y personal):** Uso cotidiano de reservas.
 
 * **Equipo de pruebas:** Validación de funcionalidades.
+
+---
 
 **1.4 Alcance del producto**
 
@@ -37,6 +42,8 @@ Beneficios principales:
 * Reducción de conflictos de horarios.
 
 * Accesibilidad multiplataforma (PC y móviles).
+
+---
 
 **1.5 Referencias**
 
