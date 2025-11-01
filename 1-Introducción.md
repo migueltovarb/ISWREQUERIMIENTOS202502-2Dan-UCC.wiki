@@ -14,13 +14,13 @@ Los requerimientos están clasificados como:
 
 Dirigido a:
 
-* Desarrolladores: Implementación del software.
+* **Desarrolladores:** Implementación del software.
 
-* Administradores: Configuración y gestión del sistema.
+* **Administradores:** Configuración y gestión del sistema.
 
-* Usuarios (estudiantes, profesores y personal): Uso cotidiano de reservas.
+* **Usuarios (estudiantes, profesores y personal):** Uso cotidiano de reservas.
 
-* Equipo de pruebas: Validación de funcionalidades.
+* **Equipo de pruebas:** Validación de funcionalidades.
 
 **1.4 Alcance del producto**
 
