@@ -129,5 +129,3 @@ El proyecto incluirá los siguientes documentos para ayudar a los usuarios:
 * Si cambia alguna política de la institución (por ejemplo, sobre el acceso o la seguridad), se deberán hacer ajustes en el sistema.
 
 Estas suposiciones son importantes para garantizar el correcto funcionamiento del sistema.
-
-![Demo](https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif)
