@@ -129,3 +129,7 @@ El proyecto incluirá los siguientes documentos para ayudar a los usuarios:
 * Si cambia alguna política de la institución (por ejemplo, sobre el acceso o la seguridad), se deberán hacer ajustes en el sistema.
 
 Estas suposiciones son importantes para garantizar el correcto funcionamiento del sistema.
+
+![Estado](https://img.shields.io/badge/estado-en%20progreso-yellow)
+![Versión](https://img.shields.io/badge/versión-1.0-blue)
+![Licencia](https://img.shields.io/badge/licencia-MIT-green)
