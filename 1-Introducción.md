@@ -2,6 +2,8 @@
 
 Este documento define los requisitos funcionales y no funcionales del Sistema de Gestión de Turnos en Laboratorios, diseñado para automatizar las reservas de equipos y espacios en laboratorios de cómputo. El sistema busca optimizar el uso de los recursos, controlar el aforo y permitir una gestión eficiente por parte de los administradores.
 
+---
+
 **1.2 Convenciones del documento**
 
 Los requerimientos están clasificados como:
