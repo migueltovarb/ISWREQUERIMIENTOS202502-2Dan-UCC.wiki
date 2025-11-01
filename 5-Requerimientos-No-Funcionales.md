@@ -5,6 +5,7 @@
 **5.3 Restricciones de Tecnología**
 
 Minimo 1
+
 **5.4 Requisitos Significativos de Arquitectura**
 
 a partir de esto como se va a programar**5.1 Objetivos de Negocio**
