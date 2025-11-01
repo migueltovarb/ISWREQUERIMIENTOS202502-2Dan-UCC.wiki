@@ -10,15 +10,15 @@ El sistema funcionará de manera independiente, pero en el futuro podría conect
 
 Los principales componentes del sistema serán:
 
-* Módulo de autenticación: permitirá el acceso con el carnet institucional.
+* **Módulo de autenticación:** permitirá el acceso con el carnet institucional.
 
-* Módulo de reservas: donde los usuarios podrán seleccionar la fecha, hora y equipo o zona que quieren usar.
+* **Módulo de reservas:** donde los usuarios podrán seleccionar la fecha, hora y equipo o zona que quieren usar.
 
-* Módulo de administración: donde los encargados podrán controlar el aforo, bloquear equipos en mantenimiento y configurar los horarios.
+* **Módulo de administración:** donde los encargados podrán controlar el aforo, bloquear equipos en mantenimiento y configurar los horarios.
 
-* Módulo de notificaciones: enviará recordatorios y avisos sobre las reservas.
+* **Módulo de notificaciones:** enviará recordatorios y avisos sobre las reservas.
 
-* Base de datos central: guardará la información de los usuarios, reservas y registros de uso.
+* **Base de datos central:** guardará la información de los usuarios, reservas y registros de uso.
 
 En resumen, el SGTL será una herramienta digital que organiza los turnos de los laboratorios, mejora el control del uso de los recursos y ayuda a mantener un registro ordenado de todas las reservas.
 
