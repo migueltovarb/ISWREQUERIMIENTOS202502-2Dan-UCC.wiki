@@ -130,6 +130,4 @@ El proyecto incluirá los siguientes documentos para ayudar a los usuarios:
 
 Estas suposiciones son importantes para garantizar el correcto funcionamiento del sistema.
 
-![Estado](https://img.shields.io/badge/estado-en%20progreso-yellow)
-![Versión](https://img.shields.io/badge/versión-1.0-blue)
-![Licencia](https://img.shields.io/badge/licencia-MIT-green)
+![Logo del proyecto](https://upload.wikimedia.org/wikipedia/commons/a/ab/Logo_TV_2015.png)
