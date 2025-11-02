@@ -5,7 +5,7 @@ A continuación, se presenta el diagrama de contexto del SGTL (Sistema de Gesti�
 En este diagrama se puede observar cómo los Administradores, Profesores y Estudiantes realizan sus acciones dentro del sistema, tales como reservar equipos o espacios, modificar horarios, consultar disponibilidad, o gestionar el mantenimiento de los recursos. También se incluyen las conexiones con elementos externos como la base de datos institucional, que almacena la información de los usuarios y las reservas, y el servidor de correo electrónico, encargado de enviar las notificaciones automáticas de confirmación o recordatorio.
 
 <p align="center">
-  <img width="781" height="531" alt="diagramaproducto drawio" src="https://github.com/user-attachments/assets/bc1da77c-2c6d-40f9-b313-0a83ad18ad45" />
+  <img width="1213" height="743" alt="Funciones del producto" src="https://github.com/user-attachments/assets/61d8bd9d-ee97-4873-9de2-3938b62b2a2b" />
 </p>
 
 Este diagrama permite comprender de manera general las interacciones entre los usuarios y el sistema, así como el flujo básico de información que ocurre entre los diferentes actores, tal como se muestra en la siguiente figura.
