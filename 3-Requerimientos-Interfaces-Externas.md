@@ -17,6 +17,7 @@ Principales secciones de la interfaz:
 * Módulo de historial, para consultar las reservas pasadas y su estado.
 
 El sistema será totalmente responsivo, lo que permitirá su uso en computadores, tablets y dispositivos móviles.
+
 **3.2 Interfaz de hardware**
 
 **3.3 Interfaces de software**
