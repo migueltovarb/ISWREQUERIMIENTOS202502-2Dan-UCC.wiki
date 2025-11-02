@@ -41,5 +41,3 @@ El SGTL se comunicará con sus componentes internos y externos mediante los sigu
 * Envío de correos electrónicos mediante el protocolo SMTP, usando las credenciales institucionales.
 
 * Cifrado de datos mediante TLS/SSL, garantizando la seguridad en la transmisión de información.
-
-Estas conexiones asegurarán que los datos del sistema viajen de forma segura, confiable y en tiempo real, evitando pérdidas o accesos no autorizados.
