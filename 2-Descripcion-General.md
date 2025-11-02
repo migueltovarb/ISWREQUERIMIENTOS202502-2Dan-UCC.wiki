@@ -85,14 +85,12 @@ El proyecto incluirá los siguientes documentos para ayudar a los usuarios:
 
 **2.7 Suposiciones y Dependencias**
 
-* Se asume que los usuarios tienen conexión estable a internet.
+Se asume que el entorno donde se ejecutará el Sistema de Gestión de Turnos en Laboratorios (SGTL) cuenta con los componentes técnicos y configuraciones adecuadas para garantizar su correcto funcionamiento.
 
-* El sistema usará los datos de los usuarios registrados en la institución.
+La institución o el usuario encargado deberán disponer de Python 3.10 o superior, el framework Django versión 4.x, y una base de datos SQLite integrada para el manejo de la información.
 
-* El servidor de la universidad estará activo y con suficiente capacidad.
+Asimismo, se requiere el uso de un entorno de desarrollo compatible, como Visual Studio Code, configurado con las extensiones necesarias para ejecutar proyectos en Python y Django.
 
-* El correo institucional funcionará correctamente para enviar notificaciones.
+Se considera también la existencia de una conexión a Internet o red local estable, necesaria para el envío de notificaciones automáticas y el acceso remoto al sistema, junto con el uso de un navegador web actualizado (por ejemplo, Google Chrome o Mozilla Firefox) para ingresar a la interfaz del sistema.
 
-* Si cambia alguna política de la institución (por ejemplo, sobre el acceso o la seguridad), se deberán hacer ajustes en el sistema.
-
-Estas suposiciones son importantes para garantizar el correcto funcionamiento del sistema.
+Finalmente, se asume que el SGTL operará en un entorno moderno, con soporte activo para sus dependencias, y que los usuarios disponen de los permisos administrativos básicos para instalar componentes y ejecutar el servidor de manera local o institucional.
