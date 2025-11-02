@@ -6,30 +6,32 @@ En este diagrama se puede observar cómo los Administradores, Profesores y Estud
 
 Este diagrama permite comprender de manera general las interacciones entre los usuarios y el sistema, así como el flujo básico de información que ocurre entre los diferentes actores, tal como se muestra en la siguiente figura.
 
-<img width="781" height="531" alt="diagramaproducto drawio" src="https://github.com/user-attachments/assets/bc1da77c-2c6d-40f9-b313-0a83ad18ad45" />
+<p align="center">
+  <img width="781" height="531" alt="diagramaproducto drawio" src="https://github.com/user-attachments/assets/bc1da77c-2c6d-40f9-b313-0a83ad18ad45" />
+</p>
 
 
 ---
 
 **2.2 Funciones del Producto**
 
-El SGTL deberá proporcionar las siguientes funciones principales:
+A continuación, se presenta el diagrama de clases del Sistema de Gestión de Turnos en Laboratorios (SGTL).
+Este diagrama muestra las principales clases, sus atributos, métodos y las relaciones entre ellas, permitiendo comprender la estructura lógica y la forma en que los diferentes componentes del sistema interactúan entre sí.
 
-* **Gestión de usuarios:** permitir el inicio de sesión y autenticación mediante el número de carnet institucional.
+En este modelo, se representan las clases principales como Usuario, Administrador, Profesor, Estudiante, Reserva, Laboratorio, Equipo, Notificación y Historial.
+Cada clase tiene un conjunto de atributos y operaciones que reflejan las funciones descritas en los requerimientos del sistema.
 
-* **Reservas:** permitir crear, consultar, reprogramar o cancelar turnos de uso de equipos o zonas del laboratorio.
+El propósito del diagrama es proporcionar una visión general del diseño orientado a objetos del sistema, donde cada clase desempeña un papel fundamental en la gestión de reservas y turnos.
 
-* **Validación de disponibilidad:** verificar en tiempo real los equipos disponibles y prevenir conflictos de horario.
+Las relaciones entre las clases permiten definir cómo se comunican los distintos módulos, por ejemplo:
 
-* **Control de aforo:** restringir el número de reservas simultáneas en función de la capacidad de cada laboratorio.
+* Los usuarios pueden crear, modificar o cancelar reservas.
 
-* **Gestión de mantenimiento:** permitir al administrador bloquear temporalmente equipos por reparaciones o calibración.
+* El administrador gestiona laboratorios, equipos y horarios.
 
-* **Notificaciones automáticas:** enviar correos o alertas internas antes de cada turno reservado.
+* El sistema genera notificaciones automáticas y mantiene un historial de las acciones realizadas.
 
-* **Historial de uso:** registrar cada reserva, uso y modificación para fines de auditoría o reportes.
-
-* **Configuración administrativa:** definir horarios permitidos, límites de uso y políticas de reserva.
+Este modelo facilita la comprensión de la estructura interna del SGTL y servirá como base para el diseño e implementación del sistema, como se muestra en la siguiente figura.
 
 ---
 
