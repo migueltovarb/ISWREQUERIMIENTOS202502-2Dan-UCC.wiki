@@ -13,4 +13,27 @@ Todas las operaciones se realizarán mediante la interfaz web y el servidor inst
 
 **3.3 Interfaces de software**
 
+El SGTL interactuará con diversos componentes de software externos para garantizar su funcionamiento correcto.
+
+Componentes principales:
+
+* **Base de datos MySQL o PostgreSQL:** utilizada para almacenar la información de usuarios, reservas, equipos y registros del sistema.
+
+* **Servidor SMTP:** empleado para enviar correos electrónicos automáticos (confirmaciones, recordatorios o notificaciones de mantenimiento).
+
+* **Navegador web:** actúa como cliente a través del cual los usuarios acceden a la aplicación.
+
+* **API REST:** conexión interna que enlaza el frontend con el backend, garantizando la comunicación entre los módulos del sistema.
+
 **3.4 Método de conexión y comunicación**
+El SGTL se comunicará con sus componentes internos y externos mediante los siguientes métodos:
+
+* Comunicación cliente-servidor local o remota, a través del protocolo HTTP/HTTPS, manejado por el servidor web.
+
+* Conexión con la base de datos mediante controladores SQL seguros (por ejemplo, el ORM de Django o las bibliotecas de Node.js).
+
+* Envío de correos electrónicos mediante el protocolo SMTP, usando las credenciales institucionales.
+
+* Cifrado de datos mediante TLS/SSL, garantizando la seguridad en la transmisión de información.
+
+Estas conexiones asegurarán que los datos del sistema viajen de forma segura, confiable y en tiempo real, evitando pérdidas o accesos no autorizados.
