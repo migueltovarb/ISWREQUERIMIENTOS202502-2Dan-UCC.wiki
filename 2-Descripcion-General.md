@@ -1,24 +1,12 @@
 **2.1 Perspectiva del Producto**
 
-El Sistema de Gestión de Turnos en Laboratorios (SGTL) es una aplicación web que busca facilitar el proceso de reserva de equipos o espacios en los laboratorios de cómputo.
-Este sistema ayudará a que los estudiantes, profesores y personal administrativo puedan organizar mejor el uso de los equipos, evitando confusiones o sobreocupación.
+A continuación, se presenta el diagrama de contexto del SGTL (Sistema de Gestión de Turnos en Laboratorios), el cual muestra la relación entre el sistema y los principales actores externos que interactúan con él.
 
-Actualmente, las reservas se hacen de forma manual o por medio de listas, lo que puede causar problemas como horarios cruzados, uso ineficiente de los equipos o falta de control sobre quién usa los laboratorios.
-El SGTL solucionará esto al ofrecer un sistema automático, rápido y fácil de usar.
+En este diagrama se puede observar cómo los Administradores, Profesores y Estudiantes realizan sus acciones dentro del sistema, tales como reservar equipos o espacios, modificar horarios, consultar disponibilidad, o gestionar el mantenimiento de los recursos. También se incluyen las conexiones con elementos externos como la base de datos institucional, que almacena la información de los usuarios y las reservas, y el servidor de correo electrónico, encargado de enviar las notificaciones automáticas de confirmación o recordatorio.
 
-El sistema funcionará con la base de datos de usuarios o el correo institucional para enviar notificaciones.
+Este diagrama permite comprender de manera general las interacciones entre los usuarios y el sistema, así como el flujo básico de información que ocurre entre los diferentes actores, tal como se muestra en la siguiente figura.
 
-Los principales componentes del sistema serán:
-
-* **Módulo de autenticación:** Permitirá el acceso con el carnet institucional.
-
-* **Módulo de reservas:** Donde los usuarios podrán seleccionar la fecha, hora y equipo o zona que quieren usar.
-
-* **Módulo de administración:** Donde los encargados podrán controlar el aforo, bloquear equipos en mantenimiento y configurar los horarios.
-
-* **Módulo de notificaciones:** Enviará recordatorios y avisos sobre las reservas.
-
-* **Base de datos central:** Guardará la información de los usuarios, reservas y registros de uso.
+![producto](file:///C:/Users/Usuario/Downloads/perspectiva%20de%20producto.drawio.png)
 
 ---
 
