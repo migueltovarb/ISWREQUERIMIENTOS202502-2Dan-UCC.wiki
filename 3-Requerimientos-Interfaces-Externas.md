@@ -6,10 +6,14 @@ Su diseño estará orientado a la simplicidad y facilidad de uso, mostrando men�
 Contará con botones, tablas de datos, formularios de reserva y paneles visuales para la gestión de equipos, horarios y usuarios.
 La interfaz seguirá un estilo limpio y funcional, con colores que representen la identidad institucional.
 
+---
+
 **3.2 Interfaz de hardware**
 
 El SGTL no requiere conexión con dispositivos de hardware externos.
 Todas las operaciones se realizarán mediante la interfaz web y el servidor institucional, que almacenará la información en una base de datos.
+
+---
 
 **3.3 Interfaces de software**
 
@@ -24,6 +28,8 @@ Componentes principales:
 * **Navegador web:** actúa como cliente a través del cual los usuarios acceden a la aplicación.
 
 * **API REST:** conexión interna que enlaza el frontend con el backend, garantizando la comunicación entre los módulos del sistema.
+
+---
 
 **3.4 Método de conexión y comunicación**
 El SGTL se comunicará con sus componentes internos y externos mediante los siguientes métodos:
