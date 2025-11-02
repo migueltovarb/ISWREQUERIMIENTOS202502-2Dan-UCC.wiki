@@ -52,7 +52,6 @@ El SGTL será utilizado por distintos tipos de usuarios, cada uno con permisos d
 |----------------------|------------------|--------------------------|
 | **Estudiantes** | Usuarios que reservan equipos o zonas para prácticas o trabajos académicos. | Crear, cancelar o reprogramar reservas propias. |
 | **Profesores** | Docentes que pueden reservar laboratorios o equipos para sus clases. | Crear reservas grupales o individuales. |
-| **Personal de laboratorio** | Encargados de verificar el estado de los equipos y el cumplimiento de las normas. | Supervisar reservas y bloquear equipos si es necesario. |
 | **Administrador** | Responsable de la gestión general del sistema. | Controlar horarios, límites de uso, aforo y generar reportes. |
 
 ---
