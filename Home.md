@@ -7,7 +7,7 @@ Documentación del proyecto.
 
 [3. Requerimientos de Interfaz Externa](3-Requerimientos-Interfaces-Externas)
 
-[4. Características](4-Caracteristicas)
+[4. Características del Sistema](4-Caracteristicas-del-Sistema)
 
 [5. Requerimientos No Funcionales](5-Requerimientos-No-Funcionales)
 
