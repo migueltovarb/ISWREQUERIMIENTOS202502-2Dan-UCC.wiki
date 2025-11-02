@@ -6,7 +6,8 @@ En este diagrama se puede observar cómo los Administradores, Profesores y Estud
 
 Este diagrama permite comprender de manera general las interacciones entre los usuarios y el sistema, así como el flujo básico de información que ocurre entre los diferentes actores, tal como se muestra en la siguiente figura.
 
-![producto](file:///C:/Users/Usuario/Downloads/perspectiva%20de%20producto.drawio.png)
+<img width="781" height="531" alt="diagramaproducto drawio" src="https://github.com/user-attachments/assets/bc1da77c-2c6d-40f9-b313-0a83ad18ad45" />
+
 
 ---
 
