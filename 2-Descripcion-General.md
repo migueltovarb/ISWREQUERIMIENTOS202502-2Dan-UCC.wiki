@@ -86,7 +86,7 @@ Estas restricciones garantizan que el sistema funcione correctamente dentro del 
 
 ---
 
-**2.6 Documentación del Usuario**
+**2.6 Guía de uso del sistema**
 
 El proyecto incluirá los siguientes documentos para ayudar a los usuarios:
 
