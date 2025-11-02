@@ -30,6 +30,7 @@ Componentes principales:
 ---
 
 **3.4 Método de conexión y comunicación**
+
 El SGTL se comunicará con sus componentes internos y externos mediante los siguientes métodos:
 
 * Comunicación cliente-servidor local o remota, a través del protocolo HTTP/HTTPS, manejado por el servidor web.
