@@ -4,7 +4,7 @@ Este documento define los requisitos funcionales y no funcionales del Sistema de
 
 ---
 
-**1.2 Convenciones del documento**
+**1.2 Convenciones**
 
 Los requerimientos están clasificados como:
 
@@ -14,9 +14,9 @@ Los requerimientos están clasificados como:
 
 ---
 
-**1.3 Audiencia objetivo**
+**1.3 Audiencia y sugerencias de lectura**
 
-Dirigido a:
+ __1.3.1 Este documento está dirigido a:__
 
 * **Desarrolladores:** Implementación del software.
 
@@ -24,7 +24,11 @@ Dirigido a:
 
 * **Usuarios (estudiantes, profesores y personal):** Uso cotidiano de reservas.
 
-* **Equipo de pruebas:** Validación de funcionalidades.
+
+**1.3.2 Orden de lectura:**
+
+https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/wiki/2-Descripcion-General 
+
 
 ---
 
