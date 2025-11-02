@@ -62,21 +62,10 @@ Pantalla: Resolución mínima de 1366x768 píxeles.
 
 **2.5 Restricciones de Diseño e Implementación**
 
-* Solo se podrá acceder al sistema con el carnet institucional.
+El desarrollo del Sistema de Gestión de Turnos en Laboratorios (SGTL) está condicionado por ciertas restricciones de diseño e implementación establecidas en los lineamientos del proyecto.
+El sistema será desarrollado utilizando el lenguaje de programación Python, junto con el framework Django, que permitirá la creación y administración de la aplicación web de forma estructurada y segura.
 
-* El máximo de usuarios activos diarios será de 300.
-
-* Cada reserva tendrá una duración máxima de 2 horas.
-
-* Las reservas estarán disponibles solo en la jornada diurna.
-
-* El sistema debe ser accesible desde computadores y dispositivos móviles.
-
-* Los datos deberán guardarse de forma segura y confidencial.
-
-* Todas las notificaciones se enviarán usando el correo institucional.
-
-Estas restricciones garantizan que el sistema funcione correctamente dentro del entorno académico.
+Para el almacenamiento de la información, se empleará una base de datos SQLite, elegida por su facilidad de configuración, compatibilidad con Django y portabilidad, lo que facilita la ejecución del sistema tanto en entornos locales como institucionales sin requerir una infraestructura compleja.
 
 ---
 
