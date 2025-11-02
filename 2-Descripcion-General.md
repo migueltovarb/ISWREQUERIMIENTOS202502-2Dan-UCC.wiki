@@ -30,6 +30,10 @@ Las relaciones entre las clases permiten definir cómo se comunican los distinto
 
 * El sistema genera notificaciones automáticas y mantiene un historial de las acciones realizadas.
 
+<p align="center">
+  <<img width="1536" height="1024" alt="2ddca5b9-89b9-450d-8099-91ec380f00f9" src="https://github.com/user-attachments/assets/68e66918-6358-4545-bf40-f9da106d97e1" />>
+</p>
+
 Este modelo facilita la comprensión de la estructura interna del SGTL y servirá como base para el diseño e implementación del sistema, como se muestra en la siguiente figura.
 
 ---
