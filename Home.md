@@ -5,7 +5,7 @@ Documentación del proyecto.
 
 [2. Descripción General](2-Descripcion-General)
 
-[3. Requerimientos de Interfaz Externa](3-Requerimientos-Externos)
+[3. Requerimientos de Interfaz Externa](3-3 Requerimientos-Interfaces-Externas)
 
 [4. Características](4-Caracteristicas)
 
