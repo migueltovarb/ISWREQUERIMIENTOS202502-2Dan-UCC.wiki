@@ -58,22 +58,11 @@ El SGTL será utilizado por distintos tipos de usuarios, cada uno con permisos d
 
 **2.4 Entorno Operativo**
 
-El sistema funcionará como una aplicación web alojada en los servidores de la institución.
-Se podrá acceder desde cualquier dispositivo con conexión a internet, como computadores, tablets o celulares.
-
-Entorno técnico básico:
-
-* Servidor: Linux o Windows Server.
-
-* Base de datos: MySQL o PostgreSQL.
-
-* Lenguaje backend: Node.js, Python o Java.
-
-* Frontend: HTML, CSS y JavaScript.
-
-* Navegadores compatibles: Google Chrome, Mozilla Firefox, Microsoft Edge y Safari.
-
-El sistema utilizará una conexión segura (HTTPS) para proteger los datos de los usuarios.
+Sistema operativo: Windows 11 o Linux Ubuntu 20.04 o superior.
+Procesador: Intel Core i3 (2.0 GHz), equivalente o superior.
+Memoria RAM: 4 GB mínimo.
+Almacenamiento: 1 GB libre.
+Pantalla: Resolución mínima de 1366x768 píxeles.
 
 ---
 
