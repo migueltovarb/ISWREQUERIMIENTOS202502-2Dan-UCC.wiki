@@ -52,11 +52,11 @@ El SGTL será utilizado por distintos tipos de usuarios, cada uno con permisos d
 
 **2.4 Entorno Operativo**
 
-Sistema operativo: Windows 11 o Linux Ubuntu 20.04 o superior.
-Procesador: Intel Core i3 (2.0 GHz), equivalente o superior.
-Memoria RAM: 4 GB mínimo.
-Almacenamiento: 1 GB libre.
-Pantalla: Resolución mínima de 1366x768 píxeles.
+* **Sistema operativo:** Windows 11 o Linux Ubuntu 20.04 o superior.
+* **Procesador:** Intel Core i3 (2.0 GHz), equivalente o superior.
+* **Memoria RAM:** 4 GB mínimo.
+* **Almacenamiento:** 1 GB libre.
+* **Pantalla:** Resolución mínima de 1366x768 píxeles.
 
 ---
 
