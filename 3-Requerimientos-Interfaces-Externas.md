@@ -27,8 +27,6 @@ Componentes principales:
 
 * **Navegador web:** actúa como cliente a través del cual los usuarios acceden a la aplicación.
 
-* **API REST:** conexión interna que enlaza el frontend con el backend, garantizando la comunicación entre los módulos del sistema.
-
 ---
 
 **3.4 Método de conexión y comunicación**
