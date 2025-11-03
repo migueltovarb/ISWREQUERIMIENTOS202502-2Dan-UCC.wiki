@@ -31,7 +31,7 @@ Las relaciones entre las clases permiten definir cómo se comunican los distinto
 * El sistema genera notificaciones automáticas y mantiene un historial de las acciones realizadas.
 
 <p align="center">
-  <img width="1213" height="743" alt="Funciones del producto" src="https://github.com/user-attachments/assets/61d8bd9d-ee97-4873-9de2-3938b62b2a2b" />
+  <![diagrama de Funciones del Producto  ](https://github.com/user-attachments/assets/289a7c1b-1a57-4975-a4e9-9a07331024cf)>
 </p>
 
 Este modelo facilita la comprensión de la estructura interna del SGTL y servirá como base para el diseño e implementación del sistema, como se muestra en la siguiente figura.
