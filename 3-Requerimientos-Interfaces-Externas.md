@@ -1,10 +1,20 @@
 **3.1 Interfaz de usuario**
 
-La interfaz de usuario del SGTL (Sistema de Gestión de Turnos en Laboratorios) será de tipo web, accesible desde cualquier navegador moderno.
-Su diseño estará orientado a la simplicidad y facilidad de uso, mostrando menús y formularios adaptados al rol del usuario (Administrador, Profesor, Personal de Laboratorio o Estudiante).
+La interfaz del SGTL será una aplicación web moderna, intuitiva y accesible desde dispositivos móviles y computadores de escritorio.
 
-Contará con botones, tablas de datos, formularios de reserva y paneles visuales para la gestión de equipos, horarios y usuarios.
-La interfaz seguirá un estilo limpio y funcional, con colores que representen la identidad institucional.
+El diseño priorizará la facilidad de uso, mostrando menús sencillos, navegación clara y validaciones de datos obligatorias.
+
+**Pantallas principales:**
+
+* Inicio de sesión: autenticación mediante carnet institucional y contraseña, con validación de credenciales válidas o inválidas.
+
+* Panel de usuario: vista con reservas activas, posibilidad de hacer nuevas reservas o cancelar/reprogramar, según rol.
+
+* Módulo administrador: opciones visibles solo para usuarios con rol administrador: gestión de laboratorios, equipos, políticas, reportes.
+
+Mensajes de error, confirmación o retroalimentación visual al completar o fallar una acción.
+
+La interfaz será responsiva: se adaptará al tamaño de pantalla de un computador, tablet o teléfono móvil.
 
 ---
 
