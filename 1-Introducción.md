@@ -56,7 +56,3 @@ Beneficios principales:
 **1.5 Referencias**
 
 * Wiegers, K. E. (1999). IEEE Software Requirements Specification Template (Versión 1.0). IEEE Computer Society.
-* OpenAI. (2023). ChatGPT (Mar 14 version) [Large language model]. https://chat.openai.com/chat
-* Anthropic. (2024). Claude 2 (versión X) [Large language model]. https://www.anthropic.com/claude
-* Google. (2025). Gemini (versión Flash 2.0) [Large language model]. https://gemini.google.com/
-* Visual Paradigm International Ltd. (2025). Visual Paradigm Community Edition (Versión 17.0) [Software]. https://www.visual-paradigm.com/
