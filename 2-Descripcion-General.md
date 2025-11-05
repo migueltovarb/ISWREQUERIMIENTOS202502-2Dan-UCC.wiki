@@ -1,4 +1,4 @@
-**2.1 Perspectiva del Producto**
+## 2.1 Perspectiva del Producto
 
 A continuación, se presenta el diagrama de contexto del SGTL (Sistema de Gestión de Turnos en Laboratorios), el cual muestra la relación entre el sistema y los principales actores externos que interactúan con él.
 
@@ -12,7 +12,7 @@ Este diagrama permite comprender de manera general las interacciones entre los u
 
 ---
 
-**2.2 Funciones del Producto**
+## 2.2 Funciones del Producto
 
 A continuación, se presenta el diagrama de clases del Sistema de Gestión de Turnos en Laboratorios (SGTL).
 Este diagrama muestra las principales clases, sus atributos, métodos y las relaciones entre ellas, permitiendo comprender la estructura lógica y la forma en que los diferentes componentes del sistema interactúan entre sí.
@@ -38,7 +38,7 @@ Este modelo facilita la comprensión de la estructura interna del SGTL y servir�
 
 ---
 
-**2.3 Clases y Características de Usuario**
+## 2.3 Clases y Características de Usuario
 
 El SGTL será utilizado por distintos tipos de usuarios, cada uno con permisos diferentes:
 
@@ -50,7 +50,7 @@ El SGTL será utilizado por distintos tipos de usuarios, cada uno con permisos d
 
 ---
 
-**2.4 Entorno Operativo**
+## 2.4 Entorno Operativo
 
 * **Sistema operativo:** Windows 11 o Linux Ubuntu 20.04 o superior.
 * **Procesador:** Intel Core i3 (2.0 GHz), equivalente o superior.
@@ -60,7 +60,7 @@ El SGTL será utilizado por distintos tipos de usuarios, cada uno con permisos d
 
 ---
 
-**2.5 Restricciones de Diseño e Implementación**
+## 2.5 Restricciones de Diseño e Implementación
 
 El desarrollo del Sistema de Gestión de Turnos en Laboratorios (SGTL) está condicionado por ciertas restricciones de diseño e implementación establecidas en los lineamientos del proyecto.
 El sistema será desarrollado utilizando el lenguaje de programación Python, junto con el framework Django, que permitirá la creación y administración de la aplicación web de forma estructurada y segura.
@@ -83,7 +83,7 @@ El proyecto incluirá los siguientes documentos para ayudar a los usuarios:
 
 ---
 
-**2.7 Suposiciones y Dependencias**
+## 2.7 Suposiciones y Dependencias
 
 Se asume que el entorno donde se ejecutará el Sistema de Gestión de Turnos en Laboratorios (SGTL) cuenta con los componentes técnicos y configuraciones adecuadas para garantizar su correcto funcionamiento.
 
