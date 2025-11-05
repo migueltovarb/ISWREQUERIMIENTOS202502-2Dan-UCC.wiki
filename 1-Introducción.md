@@ -1,10 +1,10 @@
-##**1.1 Propósito**
+## 1.1 Propósito
 
 Este documento define los requisitos funcionales y no funcionales del Sistema de Gestión de Turnos en Laboratorios, diseñado para automatizar las reservas de equipos y espacios en laboratorios de cómputo. El sistema busca optimizar el uso de los recursos, controlar el aforo y permitir una gestión eficiente por parte de los administradores.
 
 ---
 
-##**1.2 Convenciones**
+## 1.2 Convenciones
 
 Los requerimientos están clasificados como:
 
@@ -14,7 +14,7 @@ Los requerimientos están clasificados como:
 
 ---
 
-##**1.3 Audiencia y sugerencias de lectura**
+## 1.3 Audiencia y sugerencias de lectura**
 
  __1.3.1 Este documento está dirigido a:__
 
@@ -32,7 +32,7 @@ https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/wiki/2-Descripc
 
 ---
 
-##**1.4 Alcance del producto**
+## 1.4 Alcance del producto
 
 El Sistema de Gestión de Turnos en Laboratorios (SGTL) es una aplicación web desarrollada en Python, utilizando el framework Django y la base de datos SQLite. Su propósito es optimizar la administración del uso de los laboratorios de cómputo dentro de una institución educativa, permitiendo la reserva de equipos o zonas específicas en horarios determinados por parte de estudiantes, profesores y personal administrativo.
 
@@ -53,6 +53,6 @@ Beneficios principales:
 
 ---
 
-##**1.5 Referencias**
+## 1.5 Referencias
 
 * Wiegers, K. E. (1999). IEEE Software Requirements Specification Template (Versión 1.0). IEEE Computer Society.
