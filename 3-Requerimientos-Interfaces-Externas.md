@@ -1,5 +1,3 @@
-# 3. Requerimientos de Interfaces Externas
-
 ## 3.1 Interfaz de Usuario  
 La interfaz del **Sistema de Gestión de Turnos en Laboratorios (SGTL)** será una aplicación web accesible desde navegadores y dispositivos móviles.  
 Su diseño busca ser **intuitivo, claro y adaptable**, orientado a mejorar la experiencia de estudiantes, profesores y administradores.  
