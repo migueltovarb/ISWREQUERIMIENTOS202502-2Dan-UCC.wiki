@@ -9,6 +9,10 @@ Su diseño busca ser **intuitivo, claro y adaptable**, orientado a mejorar la ex
 - **Diseño responsivo:** compatible con diferentes tamaños de pantalla (teléfonos, tabletas y computadoras).  
 - **Mensajes de retroalimentación:** todos los mensajes de confirmación o error se mostrarán con un formato uniforme (colores y tipografía institucional).
 
+<p align="center">
+  <img width="1286" height="932" alt="SGTL" src="https://github.com/user-attachments/assets/1cb37ac6-1c3c-4330-b90f-41a99a710d61" />
+</p>
+
 ---
 
 ## 3.2 Interfaz de Hardware  
