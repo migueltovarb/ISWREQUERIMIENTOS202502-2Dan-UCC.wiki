@@ -1,63 +1,79 @@
-<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/1">HU-1 – Registros de Usuarios</a>
+## Módulo de Autenticación y Seguridad
 
-<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/2">HU-2 – Inicio de Sesión</a>
+**Objetivo:** Permitir el acceso seguro al sistema mediante autenticación, control de sesión y recuperación de credenciales.  
 
-<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/3">HU-3 – Cierre de Sesión</a>
+| Código | Título del Requerimiento |
+|---------|--------------------------|
+| **<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/1">HU-01</a>** | Registro de Usuario |
+| **<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/2">HU-02</a>** | Inicio de Sesión |
+| **<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/3">HU-03</a>** | Cierre de Sesión |
+| **<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/4">HU-04</a>** | Recuperación de Contraseña |
 
-<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/4">HU-4 – Recuperación de Contraseña</a>
+---
 
-<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/5">HU-5 – Visualizar lista de laboratorios</a>
+## Módulo de Gestión de Laboratorios y Equipos
+**Objetivo:** Administrar laboratorios y equipos, manteniendo actualizada su disponibilidad y estado operativo.  
 
-<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/6">HU-6 – Ver detalle de un laboratorio</a>
+| Código | Título del Requerimiento |
+|---------|--------------------------|
+| **<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/5">HU-05</a>** | Visualizar Lista de Laboratorios |
+| **<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/6">HU-06</a>** | Ver Detalle de un Laboratorio |
+| **<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/14">HU-14</a>** | Gestión de Equipos (Crear, Editar, Eliminar) |
+| **<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/15">HU-15</a>** | Marcar Equipo en Mantenimiento |
+| **<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/16">HU-16</a>** | Control de Aforo por Laboratorio |
+| **<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/30">HU-30</a>** | Soporte para Múltiples Horarios y Días Especiales |
 
-<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/7">HU-7 – Crear reserva</a>
+---
 
-<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/8">HU-8 – Crear reserva grupal</a>
+## Módulo de Reservas
+**Objetivo:** Permitir a los usuarios crear, modificar, cancelar y controlar reservas de laboratorios y equipos de forma automatizada y organizada.  
 
-<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/9">HU-9 – Validación de solapamientos</a>
+| Código | Título del Requerimiento |
+|---------|--------------------------|
+| **<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/7">HU-07</a>** | Crear Reserva (Usuario Individual) |
+| **<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/8">HU-08</a>** | Crear Reserva Grupal (Profesor) |
+| **<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/9">HU-09</a>** | Validación de Solapamientos |
+| **<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/10">HU-10</a>** | Modificar Reserva |
+| **<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/11">HU-11</a>** | Cancelar Reserva |
+| **<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/12">HU-12</a>** | Reprogramar Reserva por Administración |
+| **<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/13">HU-13</a>** | Aprobación Automática o Manual de Reservas |
+| **<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/17">HU-17</a>** | Límite de Reservas por Usuario |
+| **<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/31">HU-31</a>** | Exportar Comprobante de Reserva |
 
-<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/10">HU-10 – Modificar reserva</a>
+---
 
-<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/11">HU-11 – Cancelar reserva</a>
+## Módulo de Consultas, Reportes y Monitoreo
+**Objetivo:** Proporcionar herramientas de consulta, visualización y reporte que permitan a los usuarios y administradores analizar la información del sistema.  
 
-<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/12">HU-12 – Reprogramar reserva por administración</a>
+| Código | Título del Requerimiento |
+|---------|--------------------------|
+| **<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/18">HU-18</a>** | Búsqueda y Filtros de Reservas |
+| **<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/19">HU-19</a>** | Panel de Usuario con Calendario |
+| **<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/20">HU-20</a>** | Notificaciones Internas (In-App) |
+| **<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/21">HU-21</a>** | Envío de Correos (SMTP Seguro) |
+| **<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/22">HU-22</a>** | Reportes Exportables |
+| **<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/23">HU-23</a>** | Auditoría y Registros (Logs) |
+| **<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/28">HU-28</a>** | Indicadores en Tiempo Real |
 
-<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/13">HU-13 – Aprobación automática / manual de reservas</a>
+---
 
-<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/14">HU-14 – Gestión de equipos (crear/editar/eliminar)</a>
+## Módulo de Administración del Sistema
+**Objetivo:** Facilitar la configuración del sistema, la gestión de roles, políticas y la integridad de los datos almacenados.  
 
-<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/15">HU-15 – Marcar equipo en mantenimiento</a>
+| Código | Título del Requerimiento |
+|---------|--------------------------|
+| **<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/24">HU-24</a>** | Gestión de Roles y Permisos |
+| **<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/25">HU-25</a>** | Parámetros Globales Configurables |
+| **<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/26">HU-26</a>** | API REST Básica |
+| **<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/27">HU-27</a>** | Backup y Restauración de Datos |
+| **<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/29">HU-29</a>** | Política de Privacidad y Consentimiento |
 
-<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/16">HU-16 – Control de aforo por laboratorio</a>
+---
 
-<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/17">HU-17 – Límite de reservas por usuario</a>
+## 🧑‍🔧 Módulo de Soporte y Atención
+**🎯 Objetivo:** Permitir a los usuarios y administradores registrar, visualizar y resolver incidencias o fallos del sistema y del laboratorio.  
 
-<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/18">HU-18 – Búsqueda y filtros de reservas</a>
-
-<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/19">HU-19 – Panel de usuario con calendario</a>
-
-<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/20">HU-20 – Notificaciones internas</a>
-
-<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/21">HU-21 – Envió de Correos</a>
-
-<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/22">HU-22 – Reportes exportables</a>
-
-<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/23">HU-23 – Auditoría y registros (logs)</a>
-
-<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/24">HU-24 – Gestión de roles y permisos</a>
-
-<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/25">HU-25 – Parámetros globales configurables</a>
-
-<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/26">HU-26 – API REST básica</a>
-
-<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/27">HU-27 – Backup y restauración básica</a>
-
-<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/28">HU-28 – Indicadores en tiempo real</a>
-
-<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/29">HU-29 – Política de privacidad y consentimiento</a>
-
-<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/30">HU-30 – Soporte para múltiples horarios y días especiales</a>
-
-<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/31">HU-31 – Exportar comprobante de reserva</a>
-
-<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/32">HU-32 – Panel de incidencias / reporte de fallos</a>
+| Código | Título del Requerimiento |
+|---------|--------------------------|
+| **<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/15">HU-15</a>** | Marcar Equipo en Mantenimiento |
+| **<a href="https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/issues/32">HU-32</a>** | Panel de Incidencias / Reporte de Fallos |
