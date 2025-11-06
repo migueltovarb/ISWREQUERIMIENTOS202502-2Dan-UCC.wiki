@@ -70,8 +70,8 @@
 
 ---
 
-## 🧑‍🔧 Módulo de Soporte y Atención
-**🎯 Objetivo:** Permitir a los usuarios y administradores registrar, visualizar y resolver incidencias o fallos del sistema y del laboratorio.  
+## Módulo de Soporte y Atención
+**Objetivo:** Permitir a los usuarios y administradores registrar, visualizar y resolver incidencias o fallos del sistema y del laboratorio.  
 
 | Código | Título del Requerimiento |
 |---------|--------------------------|
