@@ -27,7 +27,7 @@ Los requerimientos están clasificados como:
 
 **1.3.2 Orden de lectura:**
 
-https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/wiki/2-Descripcion-General 
+https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/wiki/2-Descripcion-General#21-perspectiva-del-producto 
 
 
 ---
