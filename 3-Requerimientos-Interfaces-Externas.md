@@ -19,10 +19,6 @@ Su diseño busca ser **intuitivo, claro y adaptable**, orientado a mejorar la ex
   <img width="1177" height="330" alt="Botones" src="https://github.com/user-attachments/assets/ab252ff8-b5af-4926-9f83-4041df2d7c59" />
 
   <img width="1182" height="548" alt="confirmaciones" src="https://github.com/user-attachments/assets/fef80448-56fd-496c-b438-112252b215b7" />
-
-  <img width="1186" height="643" alt="detalles" src="https://github.com/user-attachments/assets/fb8a9ad7-c269-43a3-a72c-f07bdbb9343c" />
-
-  <img width="1286" height="932" alt="SGTL" src="https://github.com/user-attachments/assets/1cb37ac6-1c3c-4330-b90f-41a99a710d61" />
 </p>
 
 ---
