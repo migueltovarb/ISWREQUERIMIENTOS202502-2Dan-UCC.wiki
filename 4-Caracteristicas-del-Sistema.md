@@ -1,4 +1,4 @@
-## Módulo de Autenticación y Seguridad
+## 4.1 Módulo de Autenticación y Seguridad
 
 **Objetivo:** Permitir el acceso seguro al sistema mediante autenticación, control de sesión y recuperación de credenciales.  
 
@@ -11,7 +11,7 @@
 
 ---
 
-## Módulo de Gestión de Laboratorios y Equipos
+## 4.2 Módulo de Gestión de Laboratorios y Equipos
 **Objetivo:** Administrar laboratorios y equipos, manteniendo actualizada su disponibilidad y estado operativo.  
 
 | Código | Título del Requerimiento |
@@ -25,7 +25,7 @@
 
 ---
 
-## Módulo de Reservas
+## 4.3 Módulo de Reservas
 **Objetivo:** Permitir a los usuarios crear, modificar, cancelar y controlar reservas de laboratorios y equipos de forma automatizada y organizada.  
 
 | Código | Título del Requerimiento |
@@ -42,7 +42,7 @@
 
 ---
 
-## Módulo de Consultas, Reportes y Monitoreo
+## 4.4 Módulo de Consultas, Reportes y Monitoreo
 **Objetivo:** Proporcionar herramientas de consulta, visualización y reporte que permitan a los usuarios y administradores analizar la información del sistema.  
 
 | Código | Título del Requerimiento |
@@ -57,7 +57,7 @@
 
 ---
 
-## Módulo de Administración del Sistema
+## 4.5 Módulo de Administración del Sistema
 **Objetivo:** Facilitar la configuración del sistema, la gestión de roles, políticas y la integridad de los datos almacenados.  
 
 | Código | Título del Requerimiento |
@@ -70,7 +70,7 @@
 
 ---
 
-## Módulo de Soporte y Atención
+## 4.6 Módulo de Soporte y Atención
 **Objetivo:** Permitir a los usuarios y administradores registrar, visualizar y resolver incidencias o fallos del sistema y del laboratorio.  
 
 | Código | Título del Requerimiento |
