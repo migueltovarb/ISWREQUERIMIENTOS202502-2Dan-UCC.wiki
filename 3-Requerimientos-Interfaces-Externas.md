@@ -10,15 +10,22 @@ Su diseño busca ser **intuitivo, claro y adaptable**, orientado a mejorar la ex
 - **Mensajes de retroalimentación:** todos los mensajes de confirmación o error se mostrarán con un formato uniforme (colores y tipografía institucional).
 
 <p align="center">
-  <img width="1216" height="498" alt="stilo" src="https://github.com/user-attachments/assets/2a659cde-9e0f-4202-baef-3313f4c58d67" />
+<img width="938" height="267" alt="Paleta de Colores" src="https://github.com/user-attachments/assets/47e1191b-352a-42ec-b74b-d2a7a52c2cc7" />
 
-  <img width="1201" height="552" alt="Tipografia" src="https://github.com/user-attachments/assets/b123f648-59e6-4c5d-bed9-ae3a966a3cde" />
+<img width="933" height="543" alt="Tipografía" src="https://github.com/user-attachments/assets/ec7160f8-b0c4-4b1f-9507-fd730acd18e2" />
 
-  <img width="1198" height="385" alt="mensajes" src="https://github.com/user-attachments/assets/bcd292d4-7ae5-41c5-990b-4df297d608c9" />
+<img width="933" height="251" alt="Tablas" src="https://github.com/user-attachments/assets/db6387b1-c609-43ef-a629-9a151de1c4ca" />
 
-  <img width="1177" height="330" alt="Botones" src="https://github.com/user-attachments/assets/ab252ff8-b5af-4926-9f83-4041df2d7c59" />
+<img width="938" height="392" alt="Mensajes y Alertas" src="https://github.com/user-attachments/assets/a55cc89a-1313-412c-a0d9-941a438678e6" />
 
-  <img width="1182" height="548" alt="confirmaciones" src="https://github.com/user-attachments/assets/fef80448-56fd-496c-b438-112252b215b7" />
+<img width="653" height="41" alt="Estados" src="https://github.com/user-attachments/assets/570f40cf-4e2a-43cb-b453-55b390fb1d8e" />
+
+<img width="882" height="537" alt="Botones" src="https://github.com/user-attachments/assets/31a19893-ad28-41f3-8be0-c25125673c53" />
+
+<img width="933" height="383" alt="Campos de Formulario" src="https://github.com/user-attachments/assets/2dcf447e-88ca-463d-807d-837edc52d4a9" />
+
+<img width="937" height="475" alt="Ejemplos de Uso en el Sistema" src="https://github.com/user-attachments/assets/d379038a-dec4-4891-956a-e8725a33a299" />
+
 </p>
 
 ---
