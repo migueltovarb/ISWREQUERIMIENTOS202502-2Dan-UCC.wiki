@@ -31,8 +31,8 @@ Su diseño busca ser **intuitivo, claro y adaptable**, orientado a mejorar la ex
 ---
 
 ## 3.2 Interfaz de Hardware  
+
 No aplica
----
 
 ## 3.3 Interfaz de Software  
 El SGTL se integrará con diversos componentes de software para asegurar su correcto funcionamiento y comunicación entre módulos.  
