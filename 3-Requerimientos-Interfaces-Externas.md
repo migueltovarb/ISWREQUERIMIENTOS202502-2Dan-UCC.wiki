@@ -31,27 +31,14 @@ Su diseño busca ser **intuitivo, claro y adaptable**, orientado a mejorar la ex
 ---
 
 ## 3.2 Interfaz de Hardware  
-El sistema está diseñado para operar sobre el hardware institucional existente, sin requerir componentes especializados.  
-
-**Especificaciones mínimas:**  
-- **Cliente:** computadora, laptop, tableta o teléfono inteligente con conexión a Internet.  
-- **Servidor:** servidor web institucional con capacidad suficiente para manejar concurrencia, base de datos y notificaciones.  
-- **Periféricos:** teclado, ratón o pantalla táctil (según el dispositivo).  
-- **Equipos reservables:** computadoras, impresoras 3D, microscopios u otros dispositivos de laboratorio conectados a la red institucional.  
-- **Conectividad:** acceso desde red local o Internet, según permisos establecidos por la institución.  
-
+No aplica
 ---
 
 ## 3.3 Interfaz de Software  
 El SGTL se integrará con diversos componentes de software para asegurar su correcto funcionamiento y comunicación entre módulos.  
 
-**Componentes principales:**  
-- **Base de datos:** SQLite (por defecto), encargada del almacenamiento de usuarios, reservas, laboratorios y registros históricos.  
-- **Framework:** Django (Python), que gestiona la lógica de negocio, vistas, controladores y seguridad.  
-- **Servidor de correo electrónico:** SMTP/IMAP para envío de notificaciones automáticas y confirmaciones.  
-- **Navegadores compatibles:** Google Chrome, Mozilla Firefox, Microsoft Edge y Safari, versiones con soporte para HTML5 y CSS3.  
-- **API REST (futuro):** endpoints para integración con otros sistemas institucionales (por ejemplo, autenticación unificada o gestión académica).  
-
+**Componentes principales:**    
+- **Servidor de correo electrónico:** SMTP/IMAP para envío de notificaciones automáticas y confirmaciones.    
 ---
 
 ## 3.4 Interfaz de Comunicaciones  
