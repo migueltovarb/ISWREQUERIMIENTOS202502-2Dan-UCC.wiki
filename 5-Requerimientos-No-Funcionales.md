@@ -10,10 +10,4 @@
 | **Descripción de la restricción** | **Usuario que expresa esta restricción** | **Justificación para esta restricción** |
 |-----------------------------------|------------------------------------------|------------------------------------------|
 | El sistema debe estar completamente operativo antes del inicio del próximo semestre académico. | Coordinación de laboratorios | Es necesario garantizar la disponibilidad del sistema para gestionar los turnos de los estudiantes desde el primer día de clases. |
-
-
-
-| **Descripción de la restricción** | **Usuario que expresa esta restricción** | **Justificación para esta restricción** |
-|-----------------------------------|------------------------------------------|------------------------------------------|
 | Solo los usuarios con correo institucional podrán registrarse e iniciar sesión. | Departamento de tecnología e infraestructura | Garantiza la seguridad del acceso y evita el uso no autorizado del sistema por personas ajenas a la institución. |
-
