@@ -34,11 +34,9 @@ https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2Dan-UCC/wiki/2-Descripc
 
 ## 1.4 Alcance del producto
 
-El Sistema de Gestión de Turnos en Laboratorios (SGTL) es una aplicación web desarrollada en Python, utilizando el framework Django y la base de datos SQLite. Su propósito es optimizar la administración del uso de los laboratorios de cómputo dentro de una institución educativa, permitiendo la reserva de equipos o zonas específicas en horarios determinados por parte de estudiantes, profesores y personal administrativo.
+El Sistema de Gestión de Turnos en Laboratorios (SGTL) permite administrar de forma centralizada la reserva y uso de los laboratorios de cómputo de una institución educativa. La plataforma gestiona turnos, disponibilidad de equipos y control de aforo, asegurando una asignación eficiente y automatizada de los recursos.
 
-El sistema busca automatizar el proceso de reserva, mejorar la gestión del aforo y reducir errores manuales en la asignación de recursos. Además, ofrece registro de actividades sobre el uso de los equipos y turnos, permitiendo la generación de reportes automáticos que facilitan la monitorización y control institucional.
-
-Los administradores podrán gestionar mantenimientos, definir horarios restringidos, aprobar o rechazar reservas y consultar reportes de uso.
+El sistema integra funciones de registro de uso, supervisión de actividades y generación de reportes institucionales. Los administradores pueden configurar horarios, aprobar solicitudes, gestionar mantenimientos y monitorear el estado operativo de los laboratorios.
 
 Beneficios principales:
 
